@@ -38,7 +38,7 @@ dependencies {
   testImplementation("org.projectlombok:lombok:1.18.48")
   testAnnotationProcessor("org.projectlombok:lombok:1.18.48")
 
-  implementation("org.json:json:20260814")
+  implementation("org.json:json:20261213")
 
   implementation("org.apache.tomcat.embed:tomcat-embed-core:11.0.29")
 
